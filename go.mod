@@ -1,6 +1,6 @@
 module github.com/allan-deng/redis-id-generator
 
-go 1.21.2
+go 1.22
 
 replace github.com/allan-deng/redis-id-generator/pkg/idgen => ./pkg/idgen
 
@@ -15,7 +15,7 @@ require (
 )
 
 require (
-	github.com/andybalholm/brotli v1.0.5 // indirect
+	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/cespare/xxhash/v2 v2.1.2 // indirect
 	github.com/dgryski/go-rendezvous v0.0.0-20200823014737-9f7001d12a5f // indirect
 	github.com/fastly/go-utils v0.0.0-20180712184237-d95a45783239 // indirect
